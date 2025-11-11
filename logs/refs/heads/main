@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 a89aca785a1af17e1934b0a687a70e9033bfff0e moonsanse <49621303-moonsanse@users.noreply.replit.com> 1762831833 +0000	branch: Created from origin/main
+a89aca785a1af17e1934b0a687a70e9033bfff0e 061261ba7ca2922870c305d0224850674038007c moonsanse <49621303-moonsanse@users.noreply.replit.com> 1762831963 +0000	commit: Add nanoid to project dependencies for unique ID generation
+061261ba7ca2922870c305d0224850674038007c 0fdd4a9f248babff666dc6719a0fb1a507e6b08e moonsanse <49621303-moonsanse@users.noreply.replit.com> 1762832739 +0000	commit: Integrate Supabase for authentication and database services
+0fdd4a9f248babff666dc6719a0fb1a507e6b08e e209918c3545c3160b273d246b1fecc1af53d7f1 moonsanse <49621303-moonsanse@users.noreply.replit.com> 1762832962 +0000	commit: Add login and registration pages to the application

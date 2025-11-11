@@ -1,0 +1,9 @@
+Add login and registration pages to the application
+
+Introduces new routes for `/login` and `/register` and implements the respective UI components and authentication logic using `wouter` for routing and custom hooks for sign-in/sign-up.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 01e6aeeb-2cdb-44c5-abf4-8bca1d96b083
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: bfcd5a49-4a52-4a5e-bbbf-ed24bca7fe73
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/0d66b26e-cc36-48bc-8d63-2138bfbfd922/01e6aeeb-2cdb-44c5-abf4-8bca1d96b083/gHU1Kws
